@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+work/
+private/
+*.epro2
+*.epru
+*.kicad_pcb
+*.kicad_sch
+*.log
