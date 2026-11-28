@@ -1,0 +1,46 @@
+---
+title: "{{TITLE}}"
+source_type: {{SOURCE_TYPE}}
+speaker_count: {{SPEAKER_COUNT}}
+speakers:
+  - name: "{{SPEAKER_1_NAME}}"
+    role: "{{SPEAKER_1_ROLE}}"
+  - name: "{{SPEAKER_2_NAME}}"
+    role: "{{SPEAKER_2_ROLE}}"
+cleaning_level: {{CLEANING_LEVEL}}
+created: {{CREATED}}
+updated: {{UPDATED}}
+---
+
+# 内容概览
+
+- **总时长**：{{DURATION}}
+- **核心话题**：{{CORE_TOPIC}}
+- **问题类型**：{{PROBLEM_TYPE}}（仅连麦/访谈类）
+- **话题分段**：
+  1. [{{TIME_1}}] {{TOPIC_1}}
+  2. [{{TIME_2}}] {{TOPIC_2}}
+  3. ...
+
+---
+
+## [{{START_TIME}} - {{END_TIME}}] {{TOPIC_TITLE}}
+
+**{{SPEAKER_NAME}}**：
+
+{{DIALOGUE_CONTENT}}
+
+**{{OTHER_SPEAKER_NAME}}**：
+
+{{DIALOGUE_CONTENT}}
+
+---
+
+## [{{START_TIME}} - {{END_TIME}}] {{TOPIC_TITLE}}
+
+...
+
+---
+
+*原始来源：{{SOURCE_URL}}*
+*清洗时间：{{CREATED}}*

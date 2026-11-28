@@ -1,0 +1,69 @@
+﻿---
+title: "{{TITLE}} · 金句"
+author: "{{AUTHOR}}"
+type: quotes
+source_type: {{SOURCE_TYPE}}
+status: #📥/已整理
+tags: [{{TAG_PREFIX}}, quotes, {{MAIN_TAG}}]
+created: {{DATE_CREATED}}
+---
+
+# 💬 {{TITLE}} · 金句
+
+> 最有冲击力的原文摘录。精选 5-10 条，按主题分组。
+>
+> *由 cangjie-skill · ObsSummary 模式生成*
+
+---
+
+## 主题一：{{THEME1}}
+
+> 关联：[[📝 {{TITLE}} · 读书笔记#观点 1]]
+
+### 金句 1
+> "{{QUOTE1}}"
+>
+> —— {{AUTHOR}}，{{LOCATION1}}
+
+### 金句 2
+> "{{QUOTE2}}"
+>
+> —— {{AUTHOR}}，{{LOCATION2}}
+
+---
+
+## 主题二：{{THEME2}}
+
+> 关联：[[📝 {{TITLE}} · 读书笔记#观点 2]]
+
+### 金句 3
+> "{{QUOTE3}}"
+>
+> —— {{AUTHOR}}，{{LOCATION3}}
+
+---
+
+<!-- 更多主题按需添加 -->
+
+---
+
+## 🌟 最触动我的三句
+
+1. > "{{TOP_QUOTE1}}"
+    >
+    > 因为：{{TOP_QUOTE1_REASON}}
+
+2. > "{{TOP_QUOTE2}}"
+    >
+    > 因为：{{TOP_QUOTE2_REASON}}
+
+3. > "{{TOP_QUOTE3}}"
+    >
+    > 因为：{{TOP_QUOTE3_REASON}}
+
+---
+
+## 📂 相关
+
+- 读书笔记：[[📝 {{TITLE}} · 读书笔记]]
+- 行动与回顾：[[🎯 {{TITLE}} · 行动与回顾]]
