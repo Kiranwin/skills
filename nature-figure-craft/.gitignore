@@ -1,0 +1,23 @@
+# Self-test output from the asset modules
+pdf/
+svg/
+png/
+demo_*.png
+demo_*.pdf
+demo_*.svg
+Rplots.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
