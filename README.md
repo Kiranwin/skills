@@ -34,3 +34,9 @@
 |---|---|---|
 | chart-type-chooser | `nature-figure-craft/chart-type-chooser/` | 绘图前根据数据和论点选择图表类型 |
 | nature-figure-production | `nature-figure-craft/nature-figure-production/` | 生成符合期刊规格的可编辑科研图表 |
+
+## 硬件设计
+
+| Skill | 路径 | 用途 |
+|---|---|---|
+| kicad-easyeda-pcb | `kicad-easyeda-pcb/` | KiCad 与嘉立创EDA 电路板设计、布线、迁移和制造交付核验 |

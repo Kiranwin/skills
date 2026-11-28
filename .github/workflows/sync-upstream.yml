@@ -1,4 +1,4 @@
-name: Sync nature-figure-craft
+name: Sync upstream skills
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sync-nature-figure-craft
+  group: sync-upstream-skills
   cancel-in-progress: false
 
 jobs:
@@ -26,15 +26,28 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Pull upstream subtree
+      - name: Pull upstream subtrees
         run: |
-          git remote remove upstream >/dev/null 2>&1 || true
-          git remote add upstream https://github.com/Alto-R/nature-figure-craft.git
-          git fetch --quiet upstream main
-          before=$(git rev-parse HEAD)
-          git subtree pull --prefix=nature-figure-craft upstream main --squash -m "chore: sync nature-figure-craft from upstream"
-          after=$(git rev-parse HEAD)
-          if [ "$before" = "$after" ]; then
+          targets=(
+            "nature-figure-craft|https://github.com/Alto-R/nature-figure-craft.git"
+            "kicad-easyeda-pcb|https://github.com/Artree021/kicad-easyeda-pcb.git"
+          )
+          changed=0
+          for target in "${targets[@]}"; do
+            prefix="${target%%|*}"
+            url="${target#*|}"
+            remote="upstream-$prefix"
+            git remote remove "$remote" >/dev/null 2>&1 || true
+            git remote add "$remote" "$url"
+            git fetch --quiet "$remote" main
+            before=$(git rev-parse HEAD)
+            git subtree pull --prefix="$prefix" "$remote" main --squash -m "chore: sync $prefix from upstream"
+            after=$(git rev-parse HEAD)
+            if [ "$before" != "$after" ]; then
+              changed=1
+            fi
+          done
+          if [ "$changed" -ne 1 ]; then
             echo "UPSTREAM_UNCHANGED=1" >> "$GITHUB_ENV"
           fi
 
