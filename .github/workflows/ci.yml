@@ -34,7 +34,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: ubuntu-latest,  python: "3.9" }
+          # Python 3.9 is EOL and has no prebuilt binaries for Ubuntu 26.04
+          # (ubuntu-latest); pin it to ubuntu-24.04 to keep 3.9 tested.
+          - { os: ubuntu-24.04,   python: "3.9" }
           - { os: ubuntu-latest,  python: "3.13" }
           - { os: windows-latest, python: "3.13" }
           - { os: macos-latest,   python: "3.13" }

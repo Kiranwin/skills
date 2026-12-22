@@ -46,6 +46,12 @@ All notable changes to this project are recorded here. The format follows
 - Shortened the production skill's discovery description to fit the 1,024-character
   limit; its detailed plotting workflow remains in the skill body and references.
 
+### Fixed
+
+- CI: pin the Python 3.9 matrix job to `ubuntu-24.04` because `ubuntu-latest`
+  moved to Ubuntu 26.04, which no longer has prebuilt Python 3.9 binaries in
+  `actions/setup-python`.
+
 ## [0.2.0] - 2026-11-03
 
 ### Changed
